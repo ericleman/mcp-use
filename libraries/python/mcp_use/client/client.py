@@ -274,6 +274,7 @@ class MCPClient:
             message_handler=self.message_handler,
             logging_callback=self.logging_callback,
             middleware=self.middleware,
+            verify=self.verify,
         )
 
         # Create the session
